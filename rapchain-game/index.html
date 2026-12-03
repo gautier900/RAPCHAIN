@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAPCHAIN</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>RAP<span>CHAIN</span></h1>
+    <p class="tagline">Relie deux rappeurs de feat en feat.</p>
+  </header>
+
+  <nav id="modes">
+    <button data-mode="facile">Facile</button>
+    <button data-mode="moyen" class="active">Moyen</button>
+    <button data-mode="difficile">Difficile</button>
+    <button data-mode="jour">Défi du jour</button>
+    <button data-mode="libre">Libre</button>
+  </nav>
+
+  <section id="libre" hidden>
+    <div class="libre-row">
+      <div class="ac"><input id="libre-a" placeholder="Artiste de départ" autocomplete="off"><ul class="sugg"></ul></div>
+      <span class="arrow">→</span>
+      <div class="ac"><input id="libre-b" placeholder="Artiste d'arrivée" autocomplete="off"><ul class="sugg"></ul></div>
+      <button id="libre-go">Lancer</button>
+    </div>
+    <p id="libre-msg" class="msg"></p>
+  </section>
+
+  <section id="challenge">
+    <div class="pair">
+      <div class="artist start" id="start-name"></div>
+      <div class="vs">→</div>
+      <div class="artist target" id="target-name"></div>
+    </div>
+    <p class="optimal" id="optimal-info"></p>
+  </section>
+
+  <section id="board">
+    <ol id="chain"></ol>
+    <form id="play" autocomplete="off">
+      <div class="ac">
+        <input id="guess" placeholder="Tape un artiste qui a feat avec le dernier maillon…" autocomplete="off" spellcheck="false">
+        <ul class="sugg"></ul>
+      </div>
+      <button type="submit">Valider</button>
+    </form>
+    <p id="msg" class="msg"></p>
+    <div class="actions">
+      <button id="undo" class="ghost">↶ Retirer le dernier</button>
+      <button id="hint" class="ghost">💡 Indice</button>
+      <button id="giveup" class="ghost">🏳 Abandonner</button>
+      <button id="next" class="ghost">⟳ Nouveau défi</button>
+    </div>
+  </section>
+
+  <section id="result" hidden>
+    <h2 id="result-title"></h2>
+    <p id="result-score" class="score"></p>
+    <div id="result-optimal"></div>
+    <div class="actions">
+      <button id="share">📋 Copier le résultat</button>
+      <button id="again">Rejouer</button>
+    </div>
+  </section>
+
+  <footer id="stats"></footer>
+</main>
+<script src="data.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

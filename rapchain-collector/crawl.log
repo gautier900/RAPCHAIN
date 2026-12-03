@@ -1,0 +1,24 @@
+[seeds] 119 résolus, non trouvés : []
+[deep] seeds scannés : 2409 artistes, 9135 feats (1527s)
+[bfs d=1] explorés 2409, artistes 16707, feats 63041 (1943s)
+[bfs d=2] explorés 3000, artistes 22020, feats 88368 (2052s)
+{
+  "seconds": 2051.8,
+  "http_requests": 14795,
+  "cache_hits": 809,
+  "seeds_resolved": 119,
+  "seeds_unresolved": [],
+  "artists_explored": 3000,
+  "artists_total": 22020,
+  "edges": 88368,
+  "graph_bytes": 4455864,
+  "params": {
+    "seeds": "seeds.txt",
+    "depth": 2,
+    "min_fans": 5000,
+    "max_artists": 3000,
+    "workers": 8,
+    "rate": 8.0,
+    "out": "out"
+  }
+}
